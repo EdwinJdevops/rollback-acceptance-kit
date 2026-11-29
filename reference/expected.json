@@ -1,0 +1,60 @@
+{
+  "binaries": [
+    {
+      "sha256": "4d46a7a59a2444da2dd19362984339f6b26a4932030f042ec96d3a7c10ec2954",
+      "version": "ntfy version 2.31.1"
+    },
+    {
+      "sha256": "4aac1d7c174b7425dfc0c11f8d20980fdaf78b6a872738d8a1d6938c793a1fd9",
+      "version": "ntfy version 2.32.0"
+    }
+  ],
+  "immediate_cursor_probe": {
+    "returned_prior_probe_message": true
+  },
+  "pre_upgrade_snapshot": {
+    "cursor_present_in_cache": false,
+    "expected_burst_messages_in_full_cache": 0,
+    "health_http": 200,
+    "new_write_retrievable": true,
+    "resume": {
+      "duplicate_ids": 0,
+      "expected": 12,
+      "missing": [
+        "pending-00",
+        "pending-01",
+        "pending-02",
+        "pending-03",
+        "pending-04",
+        "pending-05",
+        "pending-06",
+        "pending-07",
+        "pending-08",
+        "pending-09",
+        "pending-10",
+        "pending-11"
+      ],
+      "previously_seen_returned": [
+        "seen-before-upgrade"
+      ],
+      "received": 1,
+      "unexpected": []
+    },
+    "resume_order_matches_candidate": false
+  },
+  "retained_cache": {
+    "cursor_present_in_cache": true,
+    "expected_burst_messages_in_full_cache": 12,
+    "health_http": 200,
+    "new_write_retrievable": true,
+    "resume": {
+      "duplicate_ids": 0,
+      "expected": 12,
+      "missing": [],
+      "previously_seen_returned": [],
+      "received": 12,
+      "unexpected": []
+    },
+    "resume_order_matches_candidate": true
+  }
+}
